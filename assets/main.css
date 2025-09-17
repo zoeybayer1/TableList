@@ -43,14 +43,14 @@ box-sizing: border-box;
             #container{
                 width: 1000px; background-color: cornflowerblue; height: 1000px; margin: 0 auto;
             }
-            .floatleft{
+            .articleleft{
                 float: left;
                 width: 500px;
                 border-radius: 25px;
                 background-color: rgb(206, 109, 255);
             }
-            .floatright{
-                 float: right;
+            .articleright{
+                float: right;
                 width: 500px;
                 height: 181px;
                 border-radius: 25px;
