@@ -1,0 +1,64 @@
+nav{
+    font-size: 16.5px;
+}
+h1{
+    
+    color: rgb(57, 30, 143);
+}
+h3{
+    clear: left;
+}
+p{
+    font-size: larger;
+    font-size: 16.5px;
+}
+table{
+    float: right;
+}
+table, th, td{
+   border: 1px solid;
+    border-color: rgb(255, 0, 0);
+text-align: center;
+background-color: rgb(255, 255, 255);
+}
+iframe{
+    float: left;
+    clear: left;
+}
+footer{
+    clear: both;
+   float: left;
+}
+ul{
+    background-color:rgb(79, 50, 172);
+    padding: 15px;
+}
+ul li{
+    background-color:rgb(255, 255, 255);
+    margin: 5px;
+}
+*{
+box-sizing: border-box;
+}
+            #container{
+                width: 1000px; background-color: cornflowerblue; height: 1000px; margin: 0 auto;
+            }
+            .floatleft{
+                float: left;
+                width: 500px;
+                border-radius: 25px;
+                background-color: rgb(206, 109, 255);
+            }
+            .floatright{
+                 float: right;
+                width: 500px;
+                height: 181px;
+                border-radius: 25px;
+                background-color: rgb(206, 109, 255);  
+            }
+.unifrakturmaguntia-regular {
+  font-family: "UnifrakturMaguntia", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
